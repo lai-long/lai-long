@@ -1,5 +1,6 @@
 ## Hi there 👋
 - 🔭 I’m currently working on Fuzhou University and learning Computer Science and Technology
+  <br>
   <img src="./images/nailong.gif">
 
 <!--
