@@ -1,7 +1,6 @@
 ## Hi there 👋
 - 🔭 I’m currently working on Fuzhou University and learning Computer Science and Technology
   <br>
-  <img src="./images/nailong.gif">
 
 <!--
 **lai-long/lai-long** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
